@@ -25,11 +25,12 @@
   --ink:         #181512;
   --sub:         #8A847B;
   --line:        #ECE7DF;
-  --accent:      #FF5A2C;
-  --accent-soft: #FFEDE5;
+  --accent:      #A3E21B;
+  --accent-text: #5E8C00;
+  --accent-soft: #F0FAD2;
   --fresh:  #1FA86A;
   --mid:    #E9A100;
-  --high:   #FF7A3C;
+  --high:   #8FCB12;
   --retire: #FF4D67;
   --r: 18px;
   --r-pill: 999px;
@@ -53,13 +54,13 @@ nav {
 .nav-links { display: flex; gap: 28px; list-style: none; }
 .nav-links a { font-size: 13.5px; font-weight: 600; color: rgba(255,255,255,0.45); text-decoration: none; letter-spacing: 0.01em; transition: color .18s; }
 .nav-links a:hover, .nav-links a.act { color: #fff; }
-.nav-cta { background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; padding: 8px 18px; border-radius: var(--r-pill); text-decoration: none; transition: opacity .18s; }
+.nav-cta { background: var(--accent); color: #181512; font-size: 13px; font-weight: 700; padding: 8px 18px; border-radius: var(--r-pill); text-decoration: none; transition: opacity .18s; }
 .nav-cta:hover { opacity: .85; }
 
 /* ── LAYOUT HELPERS ──────────────────────────────── */
 .wrap { max-width: 1160px; margin: 0 auto; padding: 0 48px; }
 .sec { padding: 96px 0; }
-.sec-label { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+.sec-label { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 14px; }
 h2.h { font-size: clamp(32px,4vw,52px); font-weight: 800; line-height: 1.05; letter-spacing: -.5px; margin-bottom: 14px; }
 p.sub { font-size: 17px; color: var(--sub); line-height: 1.65; max-width: 540px; }
 
@@ -69,7 +70,7 @@ p.sub { font-size: 17px; color: var(--sub); line-height: 1.65; max-width: 540px;
 .hero-text { padding-bottom: 80px; }
 .hero-badge {
   display: inline-flex; align-items: center; gap: 8px;
-  background: rgba(255,90,44,.12); border: 1px solid rgba(255,90,44,.25);
+  background: rgba(163,226,27,.12); border: 1px solid rgba(163,226,27,.25);
   border-radius: var(--r-pill); padding: 5px 13px;
   font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: .07em; text-transform: uppercase;
   margin-bottom: 28px;
@@ -153,7 +154,7 @@ p.hero-sub { font-size: 17px; color: rgba(255,255,255,.48); line-height: 1.65; m
 .ph-shoe-info { flex: 1; min-width: 0; }
 .ph-shoe-name { font-size: 12px; font-weight: 700; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .ph-shoe-why { font-size: 10px; color: rgba(255,255,255,.4); margin-top: 1px; }
-.ph-see { font-size: 10.5px; font-weight: 700; color: var(--accent); white-space: nowrap; }
+.ph-see { font-size: 10.5px; font-weight: 700; color: var(--accent-text); white-space: nowrap; }
 .ph-sec { padding: 8px 18px 5px; font-size: 9.5px; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; color: #8A847B; }
 .ph-row { margin: 0 10px 5px; background: #fff; border: 1px solid #ECE7DF; border-radius: 10px; padding: 10px 12px; display: flex; align-items: center; gap: 9px; }
 .ph-bar { width: 3px; height: 32px; border-radius: 2px; flex-shrink: 0; }
@@ -172,7 +173,7 @@ p.hero-sub { font-size: 17px; color: rgba(255,255,255,.48); line-height: 1.65; m
 
 /* ── WEAR SYSTEM ─────────────────────────────────── */
 #wear { background: var(--dark); }
-#wear .sec-label { color: rgba(255,90,44,.75); }
+#wear .sec-label { color: rgba(163,226,27,.75); }
 #wear h2.h { color: #fff; }
 #wear p.sub { color: rgba(255,255,255,.4); }
 .wear-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 52px; }
@@ -276,9 +277,9 @@ p.hero-sub { font-size: 17px; color: rgba(255,255,255,.48); line-height: 1.65; m
 .pricing-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 52px; max-width: 1160px; }
 .p-card { position: relative; }
 .p-card.best { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
-.p-badge { position: absolute; top: -12px; left: 24px; background: var(--accent); color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: var(--r-pill); }
+.p-badge { position: absolute; top: -12px; left: 24px; background: var(--accent); color: #181512; font-size: 11px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 4px 10px; border-radius: var(--r-pill); }
 .p-card { border-radius: var(--r); padding: 32px; border: 1px solid var(--line); background: var(--card); }
-.p-card.pro { background: var(--dark); border-color: rgba(255,90,44,.2); }
+.p-card.pro { background: var(--dark); border-color: rgba(163,226,27,.2); }
 .p-tier { font-size: 10.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; }
 .p-card:not(.pro) .p-tier { color: var(--sub); }
 .p-card.pro .p-tier { color: var(--accent); }
@@ -305,14 +306,14 @@ p.hero-sub { font-size: 17px; color: rgba(255,255,255,.48); line-height: 1.65; m
 .t-tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .t-tag { background: var(--bg-warm); border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 600; color: var(--sub); }
 .t-tag.ok { background: rgba(31,168,106,.1); border-color: rgba(31,168,106,.2); color: var(--fresh); }
-.t-tag.now { background: var(--accent-soft); border-color: rgba(255,90,44,.2); color: var(--accent); }
+.t-tag.now { background: var(--accent-soft); border-color: rgba(163,226,27,.2); color: var(--accent-text); }
 
 /* ── ROADMAP ─────────────────────────────────────── */
 #roadmap { background: var(--bg-warm); border-top: 1px solid var(--line); }
 .rm-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 18px; margin-top: 52px; }
-.rm-card.hot { background: var(--accent-soft); border-color: rgba(255,90,44,.25); }
+.rm-card.hot { background: var(--accent-soft); border-color: rgba(163,226,27,.25); }
 .rm-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 26px; }
-.rm-card.hot { background: var(--accent-soft); border-color: rgba(255,90,44,.25); }
+.rm-card.hot { background: var(--accent-soft); border-color: rgba(163,226,27,.25); }
 .rm-status { display: inline-flex; align-items: center; gap: 6px; font-size: 10.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 12px; }
 .rm-sdot { width: 6px; height: 6px; border-radius: 50%; }
 .rm-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 7px; letter-spacing: -.1px; }
@@ -464,7 +465,7 @@ footer { background: var(--dark); padding: 40px 0; border-top: 1px solid rgba(25
 <!-- SCREENSHOTS -->
 <section id="screenshots" class="sec" style="background:var(--dark);overflow:hidden;">
   <div class="wrap">
-    <div class="sec-label" style="color:rgba(255,90,44,.75);">La app por dentro</div>
+    <div class="sec-label" style="color:rgba(163,226,27,.75);">La app por dentro</div>
     <h2 class="h" style="color:#fff;">Cada pantalla,<br>diseñada para corredores.</h2>
   </div>
   <div class="sc-strip">
@@ -592,10 +593,10 @@ footer { background: var(--dark); padding: 40px 0; border-top: 1px solid rgba(25
       </div>
       <div class="wear-card">
         <div class="wring">
-          <svg viewBox="0 0 78 78"><circle cx="39" cy="39" r="30" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="6"/><circle cx="39" cy="39" r="30" fill="none" stroke="#FF7A3C" stroke-width="6" stroke-linecap="round" stroke-dasharray="188.5" stroke-dashoffset="32.0" transform="rotate(-90 39 39)"/></svg>
+          <svg viewBox="0 0 78 78"><circle cx="39" cy="39" r="30" fill="none" stroke="rgba(255,255,255,0.07)" stroke-width="6"/><circle cx="39" cy="39" r="30" fill="none" stroke="#8FCB12" stroke-width="6" stroke-linecap="round" stroke-dasharray="188.5" stroke-dashoffset="32.0" transform="rotate(-90 39 39)"/></svg>
           <div class="wring-lbl"><span class="wring-pct">83%</span><span class="wring-txt">usada</span></div>
         </div>
-        <span class="wear-chip" style="background:rgba(255,122,60,.15);color:#FF7A3C;">Desgaste alto</span>
+        <span class="wear-chip" style="background:rgba(143,203,18,.15);color:#8FCB12;">Desgaste alto</span>
         <div class="wear-name">80–99 %</div>
         <div class="wear-desc">Precaución. Riesgo de lesión en distancias largas.</div>
       </div>
@@ -621,11 +622,11 @@ footer { background: var(--dark); padding: 40px 0; border-top: 1px solid rgba(25
     <div class="tipos-grid">
       <div class="tipo-card">
         <div class="tipo-card-top">
-          <div class="tipo-dot" style="background:#F4783A;"></div>
+          <div class="tipo-dot" style="background:#8FCB12;"></div>
           <div class="tipo-name">Diario</div>
         </div>
         <div class="tipo-use">Rodaje estándar. El default cuando no aplica otra clasificación.</div>
-        <span class="tipo-chip" style="background:rgba(244,120,58,.12);color:#F4783A;">Por defecto</span>
+        <span class="tipo-chip" style="background:rgba(143,203,18,.12);color:#8FCB12;">Por defecto</span>
       </div>
       <div class="tipo-card">
         <div class="tipo-card-top">
